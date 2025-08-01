@@ -1,0 +1,12 @@
+# Ignore Python artifacts
+__pycache__/
+*.pyc
+
+# Ignore OS-specific files
+.DS_Store
+
+# Ignore temporary files
+commit_message.txt
+
+# Ignore environment variables
+.env
